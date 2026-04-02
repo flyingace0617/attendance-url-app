@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>授業記録アプリ 試作版</title>
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-card">
+      <div>
+        <div class="muted tiny">火1・金4</div>
+        <h1>2PDF</h1>
+        <div class="muted tiny">授業一覧から開くスマホ試作版</div>
+      </div>
+      <button id="kanaToggle" class="btn btn-outline small">ふりがな</button>
+    </header>
+
+    <main id="screenRoot"></main>
+  </div>
+
+  <div id="overlay" class="overlay hidden"></div>
+  <section id="sheet" class="sheet hidden" aria-hidden="true">
+    <div class="sheet-handle"></div>
+    <div class="sheet-header">
+      <div>
+        <div id="sheetLesson" class="muted tiny"></div>
+        <div id="sheetStudent" class="sheet-title"></div>
+        <div id="sheetKana" class="muted small"></div>
+      </div>
+      <button id="sheetClose" class="icon-btn" aria-label="閉じる">×</button>
+    </div>
+
+    <div class="sheet-body">
+      <section>
+        <div class="section-title">出欠状況</div>
+        <div id="statusGrid" class="status-grid"></div>
+      </section>
+
+      <section>
+        <div class="section-title">時刻入力</div>
+        <input id="timeInput" type="time" class="text-input" />
+      </section>
+
+      <section>
+        <div class="section-title">忘れ物</div>
+        <div id="remarkChips" class="chips"></div>
+      </section>
+
+      <section>
+        <div class="section-title">3観点評価（-3〜+3）</div>
+        <div id="scoreControls" class="score-stack"></div>
+      </section>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

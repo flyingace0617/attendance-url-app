@@ -1,0 +1,9 @@
+{
+  "name": "授業記録アプリ 試作版",
+  "short_name": "授業記録",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a",
+  "icons": []
+}
